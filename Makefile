@@ -1,4 +1,4 @@
 gpiotest:
-	$(CC) $(CFLAGS) -lgpio -o gpiotest gpiotest.c
+	$(CC) $(CFLAGS) -o gpiotest gpiotest.c -lgpio
 clean:
 	rm -f gpiotest
